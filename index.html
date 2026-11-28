@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="A student portfolio demonstrating CSS Flexbox and positioning.">
+  <title>Ekpa Emmanuel | Student Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body id="top">
+  <header class="site-header">
+    <nav class="navbar" aria-label="Main navigation">
+      <a class="logo" href="#top">Ekpa Emmanuel</a>
+      <ul class="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-content">
+        <p class="eyebrow">Computer Engineering Student</p>
+        <h1>Hello, I'm Ekpa Emmanuel</h1>
+        <p class="tagline">I am learning to build useful, accessible and responsive websites.</p>
+        <a class="button" href="#skills">Explore My Skills</a>
+      </div>
+    </section>
+
+    <section class="section about-section" id="about">
+      <div class="section-inner">
+        <h2>About Me</h2>
+        <p>
+          I am a Computer Engineering student developing my skills in web design
+          and programming. This portfolio demonstrates how I use CSS Flexbox
+          and positioning to create a clean page that works on different screen sizes.
+        </p>
+      </div>
+    </section>
+
+    <section class="section skills-section" id="skills">
+      <div class="section-inner">
+        <h2>My Skills</h2>
+        <p class="section-intro">These cards show skills I am currently studying and practising.</p>
+        <div class="skills-grid">
+          <article class="skill-card">
+            <span class="skill-label learning">Learning</span>
+            <h3>HTML</h3>
+            <p>I use HTML to organise webpage content with headings, paragraphs, links and sections.</p>
+            <a href="#contact">Learn more</a>
+          </article>
+          <article class="skill-card">
+            <span class="skill-label new">New</span>
+            <h3>CSS</h3>
+            <p>I use CSS to style webpages, control spacing and make layouts responsive.</p>
+            <a href="#contact">Learn more</a>
+          </article>
+          <article class="skill-card">
+            <span class="skill-label learning">Learning</span>
+            <h3>Flexbox</h3>
+            <p>I use Flexbox to align items, distribute space and arrange cards in rows.</p>
+            <a href="#contact">Learn more</a>
+          </article>
+          <article class="skill-card">
+            <span class="skill-label expert">Expert</span>
+            <h3>Problem Solving</h3>
+            <p>I practise breaking a problem into smaller steps and testing possible solutions.</p>
+            <a href="#contact">Learn more</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section contact-section" id="contact">
+      <div class="section-inner">
+        <h2>Contact</h2>
+        <p>Thank you for visiting my student portfolio.</p>
+        <a class="button" href="mailto:student@example.com">Send an Email</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; 2026 Ekpa Emmanuel. Student portfolio project.</p>
+  </footer>
+
+  <a class="back-to-top" href="#top" aria-label="Back to top">↑ <span>Back to top</span></a>
+</body>
+</html>
